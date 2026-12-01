@@ -7,7 +7,7 @@
 	"target": {
 		"feature": "28",
 		"vendor": "open",
-		"version": "28-ea+25-2095"
+		"version": "28-ea+26-2195"
 	},
 	"order": 21.0,
 	"deltas": [
@@ -74,6 +74,20 @@
 							"addedTags": [
 								"deprecated",
 								"forRemoval"
+							]
+						},
+						{
+							"type": "class",
+							"name": "InputStreamReader",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/io/InputStreamReader.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "readAllAsString()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/io/InputStreamReader.html#readAllAsString()"
+								}
 							]
 						},
 						{
@@ -1266,8 +1280,20 @@
 							"name": "ValueLayout.OfByte",
 							"status": "modified",
 							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfByte.html",
+							"addedTags": [
+								"implements ValueLayout.OfIntegral"
+							],
 							"removedTags": [
+								"implements ValueLayout",
 								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfByte.html#withSignedness(boolean)"
+								}
 							]
 						},
 						{
@@ -1302,17 +1328,47 @@
 							"name": "ValueLayout.OfInt",
 							"status": "modified",
 							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfInt.html",
+							"addedTags": [
+								"implements ValueLayout.OfIntegral"
+							],
 							"removedTags": [
+								"implements ValueLayout",
 								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfInt.html#withSignedness(boolean)"
+								}
 							]
+						},
+						{
+							"type": "interface",
+							"name": "ValueLayout.OfIntegral",
+							"status": "added",
+							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfIntegral.html"
 						},
 						{
 							"type": "interface",
 							"name": "ValueLayout.OfLong",
 							"status": "modified",
 							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfLong.html",
+							"addedTags": [
+								"implements ValueLayout.OfIntegral"
+							],
 							"removedTags": [
+								"implements ValueLayout",
 								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfLong.html#withSignedness(boolean)"
+								}
 							]
 						},
 						{
@@ -1320,8 +1376,20 @@
 							"name": "ValueLayout.OfShort",
 							"status": "modified",
 							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfShort.html",
+							"addedTags": [
+								"implements ValueLayout.OfIntegral"
+							],
 							"removedTags": [
+								"implements ValueLayout",
 								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfShort.html#withSignedness(boolean)"
+								}
 							]
 						},
 						{

@@ -7,7 +7,7 @@
 	"target": {
 		"feature": "28",
 		"vendor": "open",
-		"version": "28-ea+25-2095"
+		"version": "28-ea+26-2195"
 	},
 	"order": 19.0,
 	"deltas": [
@@ -95,6 +95,20 @@
 							"addedTags": [
 								"deprecated",
 								"forRemoval"
+							]
+						},
+						{
+							"type": "class",
+							"name": "InputStreamReader",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/io/InputStreamReader.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "readAllAsString()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/io/InputStreamReader.html#readAllAsString()"
+								}
 							]
 						},
 						{
@@ -2175,7 +2189,7 @@
 							"addedTags": [
 								"abstract",
 								"extends Object",
-								"implements ValueLayout",
+								"implements ValueLayout.OfIntegral",
 								"sealed"
 							],
 							"removedTags": [
@@ -2215,6 +2229,12 @@
 									"addedTags": [
 										"abstract"
 									]
+								},
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfByte.html#withSignedness(boolean)"
 								},
 								{
 									"type": "method",
@@ -2407,7 +2427,7 @@
 							"addedTags": [
 								"abstract",
 								"extends Object",
-								"implements ValueLayout",
+								"implements ValueLayout.OfIntegral",
 								"sealed"
 							],
 							"removedTags": [
@@ -2450,6 +2470,12 @@
 								},
 								{
 									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfInt.html#withSignedness(boolean)"
+								},
+								{
+									"type": "method",
 									"name": "withoutName()",
 									"status": "added",
 									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfInt.html#withoutName()",
@@ -2459,13 +2485,19 @@
 						},
 						{
 							"type": "interface",
+							"name": "ValueLayout.OfIntegral",
+							"status": "added",
+							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfIntegral.html"
+						},
+						{
+							"type": "interface",
 							"name": "ValueLayout.OfLong",
 							"status": "modified",
 							"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfLong.html",
 							"addedTags": [
 								"abstract",
 								"extends Object",
-								"implements ValueLayout",
+								"implements ValueLayout.OfIntegral",
 								"sealed"
 							],
 							"removedTags": [
@@ -2508,6 +2540,12 @@
 								},
 								{
 									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfLong.html#withSignedness(boolean)"
+								},
+								{
+									"type": "method",
 									"name": "withoutName()",
 									"status": "added",
 									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfLong.html#withoutName()",
@@ -2523,7 +2561,7 @@
 							"addedTags": [
 								"abstract",
 								"extends Object",
-								"implements ValueLayout",
+								"implements ValueLayout.OfIntegral",
 								"sealed"
 							],
 							"removedTags": [
@@ -2563,6 +2601,12 @@
 									"addedTags": [
 										"abstract"
 									]
+								},
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk28/docs/api/java.base/java/lang/foreign/ValueLayout.OfShort.html#withSignedness(boolean)"
 								},
 								{
 									"type": "method",
