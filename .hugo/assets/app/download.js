@@ -64,8 +64,9 @@ Vue.component('downloadlist', {
                 { id: '25', name: '25',  query: { jdk_version: '25' } },
                 { id: '26', name: '26',  query: { jdk_version: '26' } },
                 { id: '27', name: '27',  query: { jdk_version: '27' } },
-                { id: '28', name: '28',  query: { jdk_version: '28', release_status: 'ea' } }
-            ],
+                { id: '28', name: '28',  query: { jdk_version: '28', release_status: 'ea' } },
+                { id: '29', name: '29',  query: { jdk_version: '29', release_status: 'ea' } }
+           ],
             typeset: [
                 { id: 'all', name: 'All', query: {} },
                 { id: 'jdk', name: 'JDK', query: { package_type: 'jdk' } },

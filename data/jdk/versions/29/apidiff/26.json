@@ -1,0 +1,1814 @@
+{
+	"base": {
+		"feature": "26",
+		"vendor": "tem",
+		"version": "26.0.2.1+1"
+	},
+	"target": {
+		"feature": "29",
+		"vendor": "open",
+		"version": "29-ea+1-5"
+	},
+	"order": 26.0,
+	"deltas": [
+		{
+			"type": "module",
+			"name": "java.base",
+			"status": "notmodified",
+			"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/module-summary.html",
+			"deltas": [
+				{
+					"type": "package",
+					"name": "java.io",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/io/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "InputStreamReader",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/io/InputStreamReader.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "readAllAsString()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/io/InputStreamReader.html#readAllAsString()"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.lang.classfile.attribute",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/attribute/package-summary.html",
+					"deltas": [
+						{
+							"type": "interface",
+							"name": "LoadableDescriptorsAttribute",
+							"status": "added",
+							"preview": true,
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/attribute/LoadableDescriptorsAttribute.html",
+							"csr": "JDK-8339199"
+						},
+						{
+							"type": "interface",
+							"name": "StackMapFrameInfo",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/attribute/StackMapFrameInfo.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "of(Label, List, List, List)",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/attribute/StackMapFrameInfo.html#of(java.lang.classfile.Label,java.util.List,java.util.List,java.util.List)",
+									"csr": "JDK-8378185"
+								},
+								{
+									"type": "method",
+									"name": "unsetFields()",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/attribute/StackMapFrameInfo.html#unsetFields()",
+									"csr": "JDK-8378185"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.lang.classfile.instruction",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/instruction/package-summary.html",
+					"deltas": [
+						{
+							"type": "interface",
+							"name": "IncrementInstruction",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/instruction/IncrementInstruction.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "of(Opcode, int, int)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/instruction/IncrementInstruction.html#of(java.lang.classfile.Opcode,int,int)",
+									"csr": "JDK-8373709"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.lang.classfile",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "Attributes",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/Attributes.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "NAME_LOADABLE_DESCRIPTORS",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/Attributes.html#NAME_LOADABLE_DESCRIPTORS",
+									"csr": "JDK-8339199"
+								},
+								{
+									"type": "method",
+									"name": "loadableDescriptors()",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/Attributes.html#loadableDescriptors()",
+									"csr": "JDK-8339199"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "ClassFile",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/ClassFile.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "ACC_IDENTITY",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/ClassFile.html#ACC_IDENTITY",
+									"csr": "JDK-8339199"
+								},
+								{
+									"type": "field",
+									"name": "ACC_STRICT_INIT",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/ClassFile.html#ACC_STRICT_INIT",
+									"csr": "JDK-8378185"
+								},
+								{
+									"type": "field",
+									"name": "JAVA_27_VERSION",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/ClassFile.html#JAVA_27_VERSION",
+									"csr": "JDK-8371068"
+								},
+								{
+									"type": "field",
+									"name": "JAVA_28_VERSION",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/ClassFile.html#JAVA_28_VERSION",
+									"csr": "JDK-8384837"
+								},
+								{
+									"type": "field",
+									"name": "JAVA_29_VERSION",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/classfile/ClassFile.html#JAVA_29_VERSION",
+									"csr": "JDK-8396533"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.lang.constant",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/constant/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "DynamicCallSiteDesc",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/constant/DynamicCallSiteDesc.html",
+							"addedTags": [
+								"implements ConstantDescs.CallSiteBootstrapMethodHook"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "bootstrapMethod()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/constant/DynamicCallSiteDesc.html#bootstrapMethod()",
+									"csr": "JDK-8380568"
+								},
+								{
+									"type": "method",
+									"name": "bootstrapMethod()",
+									"status": "removed",
+									"csr": "JDK-8380568"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "ConstantDescs.CallSiteBootstrapMethodHook",
+							"status": "added",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/constant/ConstantDescs.CallSiteBootstrapMethodHook.html",
+							"csr": "JDK-8380568"
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.lang.foreign",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/package-summary.html",
+					"deltas": [
+						{
+							"type": "interface",
+							"name": "MemorySegment",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/MemorySegment.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "copy(String, Charset, int, MemorySegment, long, int)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/MemorySegment.html#copy(java.lang.String,java.nio.charset.Charset,int,java.lang.foreign.MemorySegment,long,int)",
+									"csr": "JDK-8372338"
+								},
+								{
+									"type": "method",
+									"name": "getString(long, Charset, long)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/MemorySegment.html#getString(long,java.nio.charset.Charset,long)",
+									"csr": "JDK-8372338"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "SegmentAllocator",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/SegmentAllocator.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "allocateFrom(String, Charset, int, int)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/SegmentAllocator.html#allocateFrom(java.lang.String,java.nio.charset.Charset,int,int)",
+									"csr": "JDK-8372338"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "ValueLayout.OfByte",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfByte.html",
+							"addedTags": [
+								"implements ValueLayout.OfIntegral"
+							],
+							"removedTags": [
+								"implements ValueLayout"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfByte.html#withSignedness(boolean)"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "ValueLayout.OfInt",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfInt.html",
+							"addedTags": [
+								"implements ValueLayout.OfIntegral"
+							],
+							"removedTags": [
+								"implements ValueLayout"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfInt.html#withSignedness(boolean)"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "ValueLayout.OfIntegral",
+							"status": "added",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfIntegral.html"
+						},
+						{
+							"type": "interface",
+							"name": "ValueLayout.OfLong",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfLong.html",
+							"addedTags": [
+								"implements ValueLayout.OfIntegral"
+							],
+							"removedTags": [
+								"implements ValueLayout"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfLong.html#withSignedness(boolean)"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "ValueLayout.OfShort",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfShort.html",
+							"addedTags": [
+								"implements ValueLayout.OfIntegral"
+							],
+							"removedTags": [
+								"implements ValueLayout"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "withSignedness(boolean)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/foreign/ValueLayout.OfShort.html#withSignedness(boolean)"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.lang.invoke",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/invoke/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "MethodHandles",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/invoke/MethodHandles.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "synchronize(MethodHandle)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/invoke/MethodHandles.html#synchronize(java.lang.invoke.MethodHandle)",
+									"csr": "JDK-8392174"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.lang.reflect",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "Executable",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Executable.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "toGenericString()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Executable.html#toGenericString()",
+									"removedTags": [
+										"abstract"
+									]
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "Field",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Field.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "isStrictInit()",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Field.html#isStrictInit()",
+									"csr": "JDK-8378185"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "Modifier",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Modifier.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "classModifiers()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Modifier.html#classModifiers()",
+									"addedTags": [
+										"deprecated"
+									]
+								},
+								{
+									"type": "method",
+									"name": "constructorModifiers()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Modifier.html#constructorModifiers()",
+									"addedTags": [
+										"deprecated"
+									]
+								},
+								{
+									"type": "method",
+									"name": "fieldModifiers()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Modifier.html#fieldModifiers()",
+									"addedTags": [
+										"deprecated"
+									]
+								},
+								{
+									"type": "method",
+									"name": "interfaceModifiers()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Modifier.html#interfaceModifiers()",
+									"addedTags": [
+										"deprecated"
+									]
+								},
+								{
+									"type": "method",
+									"name": "methodModifiers()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Modifier.html#methodModifiers()",
+									"addedTags": [
+										"deprecated"
+									]
+								},
+								{
+									"type": "method",
+									"name": "parameterModifiers()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Modifier.html#parameterModifiers()",
+									"addedTags": [
+										"deprecated"
+									]
+								},
+								{
+									"type": "method",
+									"name": "toString(int)",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/Modifier.html#toString(int)",
+									"addedTags": [
+										"deprecated"
+									]
+								}
+							]
+						},
+						{
+							"type": "enum",
+							"name": "AccessFlag",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/AccessFlag.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "IDENTITY",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/AccessFlag.html#IDENTITY",
+									"csr": "JDK-8339199"
+								},
+								{
+									"type": "field",
+									"name": "STRICT_INIT",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/AccessFlag.html#STRICT_INIT",
+									"csr": "JDK-8378185"
+								}
+							]
+						},
+						{
+							"type": "enum",
+							"name": "ClassFileFormatVersion",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/ClassFileFormatVersion.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "RELEASE_27",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/ClassFileFormatVersion.html#RELEASE_27",
+									"csr": "JDK-8371068"
+								},
+								{
+									"type": "field",
+									"name": "RELEASE_28",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/ClassFileFormatVersion.html#RELEASE_28",
+									"csr": "JDK-8384837"
+								},
+								{
+									"type": "field",
+									"name": "RELEASE_29",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/reflect/ClassFileFormatVersion.html#RELEASE_29",
+									"csr": "JDK-8396533"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.lang",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "Character.UnicodeBlock",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeBlock.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "ARCHAIC_CUNEIFORM_NUMERALS",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeBlock.html#ARCHAIC_CUNEIFORM_NUMERALS",
+									"csr": "JDK-8396585"
+								},
+								{
+									"type": "field",
+									"name": "BENGALI_SUPPLEMENT",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeBlock.html#BENGALI_SUPPLEMENT",
+									"csr": "JDK-8396585"
+								},
+								{
+									"type": "field",
+									"name": "JURCHEN",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeBlock.html#JURCHEN",
+									"csr": "JDK-8396585"
+								},
+								{
+									"type": "field",
+									"name": "JURCHEN_RADICALS",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeBlock.html#JURCHEN_RADICALS",
+									"csr": "JDK-8396585"
+								},
+								{
+									"type": "field",
+									"name": "MISCELLANEOUS_SYMBOLS_AND_ARROWS_EXTENDED",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeBlock.html#MISCELLANEOUS_SYMBOLS_AND_ARROWS_EXTENDED",
+									"csr": "JDK-8396585"
+								},
+								{
+									"type": "field",
+									"name": "MUSICAL_SYMBOLS_SUPPLEMENT",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeBlock.html#MUSICAL_SYMBOLS_SUPPLEMENT",
+									"csr": "JDK-8396585"
+								},
+								{
+									"type": "field",
+									"name": "SEAL",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeBlock.html#SEAL",
+									"csr": "JDK-8396585"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "Class",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Class.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "isValue()",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Class.html#isValue()",
+									"csr": "JDK-8339199"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "IdentityException",
+							"status": "added",
+							"preview": true,
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/IdentityException.html",
+							"csr": "JDK-8339199"
+						},
+						{
+							"type": "class",
+							"name": "Math",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Math.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "acosh(double)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Math.html#acosh(double)",
+									"csr": "JDK-8376782"
+								},
+								{
+									"type": "method",
+									"name": "asinh(double)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Math.html#asinh(double)",
+									"csr": "JDK-8376469"
+								},
+								{
+									"type": "method",
+									"name": "atanh(double)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Math.html#atanh(double)",
+									"csr": "JDK-8378161"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "StrictMath",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/StrictMath.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "acosh(double)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/StrictMath.html#acosh(double)",
+									"csr": "JDK-8376782"
+								},
+								{
+									"type": "method",
+									"name": "asinh(double)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/StrictMath.html#asinh(double)",
+									"csr": "JDK-8376469"
+								},
+								{
+									"type": "method",
+									"name": "atanh(double)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/StrictMath.html#atanh(double)",
+									"csr": "JDK-8378161"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "String",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/String.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "codePointCount()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/String.html#codePointCount()",
+									"csr": "JDK-8367425"
+								},
+								{
+									"type": "method",
+									"name": "encodedLength(Charset)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/String.html#encodedLength(java.nio.charset.Charset)",
+									"csr": "JDK-8375318"
+								}
+							]
+						},
+						{
+							"type": "enum",
+							"name": "Character.UnicodeScript",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeScript.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "JURCHEN",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeScript.html#JURCHEN",
+									"csr": "JDK-8396585"
+								},
+								{
+									"type": "field",
+									"name": "PROTO_CUNEIFORM",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeScript.html#PROTO_CUNEIFORM",
+									"csr": "JDK-8396585"
+								},
+								{
+									"type": "field",
+									"name": "SEAL",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.UnicodeScript.html#SEAL",
+									"csr": "JDK-8396585"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "LazyConstant",
+							"status": "notmodified",
+							"preview": true,
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/LazyConstant.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "isInitialized()",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8376812"
+								},
+								{
+									"type": "method",
+									"name": "orElse(Object)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8376812"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.math",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/math/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "BigDecimal",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/math/BigDecimal.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "rootn(int, MathContext)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/math/BigDecimal.html#rootn(int,java.math.MathContext)",
+									"csr": "JDK-8366479"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.security.cert",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/cert/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "X509CRL",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/cert/X509CRL.html",
+							"addedTags": [
+								"implements BinaryEncodable"
+							],
+							"removedTags": [
+								"implements DEREncodable"
+							]
+						},
+						{
+							"type": "class",
+							"name": "X509Certificate",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/cert/X509Certificate.html",
+							"addedTags": [
+								"implements BinaryEncodable"
+							],
+							"removedTags": [
+								"implements DEREncodable"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "checkValidity(Instant)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/cert/X509Certificate.html#checkValidity(java.time.Instant)",
+									"csr": "JDK-8379914"
+								},
+								{
+									"type": "method",
+									"name": "getNotAfterInstant()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/cert/X509Certificate.html#getNotAfterInstant()",
+									"csr": "JDK-8379914"
+								},
+								{
+									"type": "method",
+									"name": "getNotBeforeInstant()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/cert/X509Certificate.html#getNotBeforeInstant()",
+									"csr": "JDK-8379914"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.security.spec",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/spec/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "PKCS8EncodedKeySpec",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/spec/PKCS8EncodedKeySpec.html",
+							"addedTags": [
+								"implements BinaryEncodable"
+							],
+							"removedTags": [
+								"implements DEREncodable"
+							]
+						},
+						{
+							"type": "class",
+							"name": "X509EncodedKeySpec",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/spec/X509EncodedKeySpec.html",
+							"addedTags": [
+								"implements BinaryEncodable"
+							],
+							"removedTags": [
+								"implements DEREncodable"
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.security",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "KeyPair",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/KeyPair.html",
+							"addedTags": [
+								"implements BinaryEncodable"
+							],
+							"removedTags": [
+								"implements DEREncodable"
+							]
+						},
+						{
+							"type": "class",
+							"name": "KeyStoreSpi",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/KeyStoreSpi.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "engineGetCreationInstant(String)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/KeyStoreSpi.html#engineGetCreationInstant(java.lang.String)",
+									"csr": "JDK-8375012"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "KeyStore",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/KeyStore.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "getCreationInstant(String)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/KeyStore.html#getCreationInstant(java.lang.String)",
+									"csr": "JDK-8375012"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "PEMDecoder",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMDecoder.html",
+							"removedTags": [
+								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "decode(InputStream)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMDecoder.html#decode(java.io.InputStream)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "decode(InputStream)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "decode(InputStream, Class)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMDecoder.html#decode(java.io.InputStream,java.lang.Class)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "decode(InputStream, Class)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "decode(String)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMDecoder.html#decode(java.lang.String)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "decode(String)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "decode(String, Class)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMDecoder.html#decode(java.lang.String,java.lang.Class)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "decode(String, Class)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "withFactoriesOf(Provider)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMDecoder.html#withFactoriesOf(java.security.Provider)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "withFactory(Provider)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "PEMEncoder",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMEncoder.html",
+							"removedTags": [
+								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "encode(BinaryEncodable)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMEncoder.html#encode(java.security.BinaryEncodable)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "encode(DEREncodable)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "encodeToString(BinaryEncodable)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEMEncoder.html#encodeToString(java.security.BinaryEncodable)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "encodeToString(DEREncodable)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "PEM",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEM.html",
+							"addedTags": [
+								"extends Object",
+								"implements BinaryEncodable"
+							],
+							"removedTags": [
+								"extends Record",
+								"implements DEREncodable",
+								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "PEM(String, byte[])",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEM.html#%3Cinit%3E(java.lang.String,byte%5B%5D)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "PEM(String, byte[], byte[])",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEM.html#%3Cinit%3E(java.lang.String,byte%5B%5D,byte%5B%5D)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "content()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEM.html#content()",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "content()",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "decode()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEM.html#decode()",
+									"removedTags": [
+										"final"
+									]
+								},
+								{
+									"type": "method",
+									"name": "equals(Object)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "hashCode()",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "toString()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/PEM.html#toString()",
+									"removedTags": [
+										"final"
+									]
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "AsymmetricKey",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/AsymmetricKey.html",
+							"addedTags": [
+								"implements BinaryEncodable"
+							],
+							"removedTags": [
+								"implements DEREncodable"
+							]
+						},
+						{
+							"type": "interface",
+							"name": "BinaryEncodable",
+							"status": "added",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/security/BinaryEncodable.html",
+							"csr": "JDK-8378136"
+						},
+						{
+							"type": "interface",
+							"name": "DEREncodable",
+							"status": "removed",
+							"preview": true,
+							"csr": "JDK-8378136"
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.time.format",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/time/format/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "DateTimeFormatterPatternProvider",
+							"status": "added",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/time/format/DateTimeFormatterPatternProvider.html",
+							"csr": "JDK-8383342"
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.util.concurrent",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "StructureViolationException",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructureViolationException.html",
+							"removedTags": [
+								"preview"
+							]
+						},
+						{
+							"type": "class",
+							"name": "StructuredTaskScope.CancelledByTimeoutException",
+							"status": "added",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.CancelledByTimeoutException.html",
+							"csr": "JDK-8380114"
+						},
+						{
+							"type": "class",
+							"name": "StructuredTaskScope.FailedException",
+							"status": "removed",
+							"preview": true,
+							"csr": "JDK-8380114"
+						},
+						{
+							"type": "class",
+							"name": "StructuredTaskScope.TimeoutException",
+							"status": "removed",
+							"preview": true,
+							"csr": "JDK-8380114"
+						},
+						{
+							"type": "class",
+							"name": "ThreadPoolExecutor",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "finalize()",
+									"status": "removed",
+									"csr": "JDK-8371856"
+								}
+							]
+						},
+						{
+							"type": "enum",
+							"name": "StructuredTaskScope.Subtask.State",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.Subtask.State.html",
+							"removedTags": [
+								"preview"
+							]
+						},
+						{
+							"type": "interface",
+							"name": "StructuredTaskScope.Configuration",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.Configuration.html",
+							"removedTags": [
+								"preview"
+							]
+						},
+						{
+							"type": "interface",
+							"name": "StructuredTaskScope.Joiner",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.Joiner.html",
+							"removedTags": [
+								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "allSuccessfulOrThrow(Function)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.Joiner.html#allSuccessfulOrThrow(java.util.function.Function)",
+									"csr": "JDK-8380114"
+								},
+								{
+									"type": "method",
+									"name": "anySuccessfulOrThrow(Function)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.Joiner.html#anySuccessfulOrThrow(java.util.function.Function)",
+									"csr": "JDK-8380114"
+								},
+								{
+									"type": "method",
+									"name": "awaitAll()",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8380114"
+								},
+								{
+									"type": "method",
+									"name": "awaitAllSuccessfulOrThrow(Function)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.Joiner.html#awaitAllSuccessfulOrThrow(java.util.function.Function)",
+									"csr": "JDK-8380114"
+								},
+								{
+									"type": "method",
+									"name": "onTimeout()",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8380114"
+								},
+								{
+									"type": "method",
+									"name": "timeout()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.Joiner.html#timeout()",
+									"csr": "JDK-8380114"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "StructuredTaskScope.Subtask",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.Subtask.html",
+							"removedTags": [
+								"preview"
+							]
+						},
+						{
+							"type": "interface",
+							"name": "StructuredTaskScope",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.html",
+							"removedTags": [
+								"preview"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "join()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.html#join()",
+									"addedTags": [
+										"throws Throwable"
+									]
+								},
+								{
+									"type": "method",
+									"name": "open(UnaryOperator)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/concurrent/StructuredTaskScope.html#open(java.util.function.UnaryOperator)",
+									"csr": "JDK-8380114"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "java.util",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "EnumSet",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/EnumSet.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "spliterator()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/EnumSet.html#spliterator()",
+									"csr": "JDK-8179918"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "Locale",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Locale.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "getDisplayCountry()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Locale.html#getDisplayCountry()",
+									"removedTags": [
+										"final"
+									]
+								},
+								{
+									"type": "method",
+									"name": "getDisplayLanguage()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Locale.html#getDisplayLanguage()",
+									"removedTags": [
+										"final"
+									]
+								},
+								{
+									"type": "method",
+									"name": "getDisplayName()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Locale.html#getDisplayName()",
+									"removedTags": [
+										"final"
+									]
+								},
+								{
+									"type": "method",
+									"name": "getDisplayVariant()",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Locale.html#getDisplayVariant()",
+									"removedTags": [
+										"final"
+									]
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "Objects",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Objects.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "hasIdentity(Object)",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Objects.html#hasIdentity(java.lang.Object)",
+									"csr": "JDK-8339199"
+								},
+								{
+									"type": "method",
+									"name": "requireIdentity(Object)",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Objects.html#requireIdentity(java.lang.Object)",
+									"csr": "JDK-8339199"
+								},
+								{
+									"type": "method",
+									"name": "requireIdentity(Object, String)",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Objects.html#requireIdentity(java.lang.Object,java.lang.String)",
+									"csr": "JDK-8339199"
+								},
+								{
+									"type": "method",
+									"name": "requireIdentity(Object, Supplier)",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Objects.html#requireIdentity(java.lang.Object,java.util.function.Supplier)",
+									"csr": "JDK-8339199"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "PriorityQueue",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/PriorityQueue.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "PriorityQueue(Collection, Comparator)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/PriorityQueue.html#%3Cinit%3E(java.util.Collection,java.util.Comparator)",
+									"csr": "JDK-8336686"
+								}
+							]
+						},
+						{
+							"type": "interface",
+							"name": "Set",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Set.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "ofLazy(Set, Predicate)",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/util/Set.html#ofLazy(java.util.Set,java.util.function.Predicate)",
+									"csr": "JDK-8376812"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "javax.crypto",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "CryptoException",
+							"status": "added",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/CryptoException.html",
+							"csr": "JDK-8378136"
+						},
+						{
+							"type": "class",
+							"name": "EncryptedPrivateKeyInfo",
+							"status": "modified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/EncryptedPrivateKeyInfo.html",
+							"addedTags": [
+								"implements BinaryEncodable"
+							],
+							"removedTags": [
+								"implements DEREncodable"
+							],
+							"deltas": [
+								{
+									"type": "method",
+									"name": "encrypt(BinaryEncodable, Key, String, AlgorithmParameterSpec, Provider, SecureRandom)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/EncryptedPrivateKeyInfo.html#encrypt(java.security.BinaryEncodable,java.security.Key,java.lang.String,java.security.spec.AlgorithmParameterSpec,java.security.Provider,java.security.SecureRandom)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "encrypt(BinaryEncodable, char[])",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/EncryptedPrivateKeyInfo.html#encrypt(java.security.BinaryEncodable,char%5B%5D)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "encrypt(BinaryEncodable, char[], String, AlgorithmParameterSpec, Provider)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/EncryptedPrivateKeyInfo.html#encrypt(java.security.BinaryEncodable,char%5B%5D,java.lang.String,java.security.spec.AlgorithmParameterSpec,java.security.Provider)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "encrypt(DEREncodable, Key, String, AlgorithmParameterSpec, Provider, SecureRandom)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "encrypt(DEREncodable, char[])",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "encrypt(DEREncodable, char[], String, AlgorithmParameterSpec, Provider)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "getKey(Key)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/EncryptedPrivateKeyInfo.html#getKey(java.security.Key)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "getKey(Key, Provider)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "getKey(char[])",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/EncryptedPrivateKeyInfo.html#getKey(char%5B%5D)",
+									"removedTags": [
+										"preview"
+									]
+								},
+								{
+									"type": "method",
+									"name": "getKeyPair(Key)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/EncryptedPrivateKeyInfo.html#getKeyPair(java.security.Key)",
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "getKeyPair(Key, Provider)",
+									"status": "removed",
+									"preview": true,
+									"csr": "JDK-8378136"
+								},
+								{
+									"type": "method",
+									"name": "getKeyPair(char[])",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/crypto/EncryptedPrivateKeyInfo.html#getKeyPair(char%5B%5D)",
+									"removedTags": [
+										"preview"
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "javax.net.ssl",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "ExtendedSSLSession",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/ExtendedSSLSession.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "getNamedGroup()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/ExtendedSSLSession.html#getNamedGroup()",
+									"csr": "JDK-8391564"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "SSLEngine",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/SSLEngine.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "getSupportedNamedGroups()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/SSLEngine.html#getSupportedNamedGroups()",
+									"csr": "JDK-8391564"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "SSLServerSocket",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/SSLServerSocket.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "getSupportedNamedGroups()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/SSLServerSocket.html#getSupportedNamedGroups()",
+									"csr": "JDK-8391564"
+								}
+							]
+						},
+						{
+							"type": "class",
+							"name": "SSLSocket",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/SSLSocket.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "getSupportedNamedGroups()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/javax/net/ssl/SSLSocket.html#getSupportedNamedGroups()",
+									"csr": "JDK-8391564"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "module",
+			"name": "java.compiler",
+			"status": "notmodified",
+			"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/module-summary.html",
+			"deltas": [
+				{
+					"type": "package",
+					"name": "javax.lang.model.element",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/javax/lang/model/element/package-summary.html",
+					"deltas": [
+						{
+							"type": "enum",
+							"name": "Modifier",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/javax/lang/model/element/Modifier.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "VALUE",
+									"status": "added",
+									"preview": true,
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/javax/lang/model/element/Modifier.html#VALUE",
+									"csr": "JDK-8339199"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "javax.lang.model",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/javax/lang/model/package-summary.html",
+					"deltas": [
+						{
+							"type": "enum",
+							"name": "SourceVersion",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/javax/lang/model/SourceVersion.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "RELEASE_27",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/javax/lang/model/SourceVersion.html#RELEASE_27",
+									"csr": "JDK-8371071"
+								},
+								{
+									"type": "field",
+									"name": "RELEASE_28",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/javax/lang/model/SourceVersion.html#RELEASE_28",
+									"csr": "JDK-8384837"
+								},
+								{
+									"type": "field",
+									"name": "RELEASE_29",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.compiler/javax/lang/model/SourceVersion.html#RELEASE_29",
+									"csr": "JDK-8396533"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "module",
+			"name": "java.desktop",
+			"status": "notmodified",
+			"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/module-summary.html",
+			"deltas": [
+				{
+					"type": "package",
+					"name": "java.awt.geom",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/java/awt/geom/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "Arc2D",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/java/awt/geom/Arc2D.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "getBounds()",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/java/awt/geom/Arc2D.html#getBounds()",
+									"csr": "JDK-8374859"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "package",
+					"name": "javax.swing",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/javax/swing/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "JEditorPane.JEditorPaneAccessibleHypertextSupport",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/javax/swing/JEditorPane.JEditorPaneAccessibleHypertextSupport.html",
+							"deltas": [
+								{
+									"type": "method",
+									"name": "changedUpdate(DocumentEvent)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/javax/swing/JEditorPane.JEditorPaneAccessibleHypertextSupport.html#changedUpdate(javax.swing.event.DocumentEvent)",
+									"csr": "JDK-8380790"
+								},
+								{
+									"type": "method",
+									"name": "insertUpdate(DocumentEvent)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/javax/swing/JEditorPane.JEditorPaneAccessibleHypertextSupport.html#insertUpdate(javax.swing.event.DocumentEvent)",
+									"csr": "JDK-8380790"
+								},
+								{
+									"type": "method",
+									"name": "removeUpdate(DocumentEvent)",
+									"status": "added",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.desktop/javax/swing/JEditorPane.JEditorPaneAccessibleHypertextSupport.html#removeUpdate(javax.swing.event.DocumentEvent)",
+									"csr": "JDK-8380790"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "module",
+			"name": "java.management",
+			"status": "notmodified",
+			"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.management/module-summary.html",
+			"deltas": [
+				{
+					"type": "package",
+					"name": "javax.management.openmbean",
+					"status": "notmodified",
+					"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.management/javax/management/openmbean/package-summary.html",
+					"deltas": [
+						{
+							"type": "class",
+							"name": "OpenType",
+							"status": "notmodified",
+							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.management/javax/management/openmbean/OpenType.html",
+							"deltas": [
+								{
+									"type": "field",
+									"name": "ALLOWED_CLASSNAMES",
+									"status": "modified",
+									"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.management/javax/management/openmbean/OpenType.html#ALLOWED_CLASSNAMES",
+									"addedTags": [
+										"forRemoval"
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}
