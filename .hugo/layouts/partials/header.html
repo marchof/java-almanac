@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="{{ $stylefp.RelPermalink }}" integrity="{{ $stylefp.Data.Integrity }}">
   <link rel="shortcut icon" type="image/png" href="{{ "img/duke64.png" | relURL }}">
   <link rel="canonical" href="{{ .Permalink }}">
-  {{ with .Params.description -}}
+  {{ with .Description -}}
   <meta name="description" content="{{ . }}">
   {{- end }}
   {{- partial "opengraph.html" . }}

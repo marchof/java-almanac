@@ -6,7 +6,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Java Version Almanac">
 <meta property="og:title" content="{{ .Title }}">
-{{ with .Params.description -}}
+{{ with .Description -}}
 <meta property="og:description" content="{{ . }}">
 {{- end }}
 <meta property="og:image" content="{{ $image.Permalink }}">
