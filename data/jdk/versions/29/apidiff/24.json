@@ -7,7 +7,7 @@
 	"target": {
 		"feature": "29",
 		"vendor": "open",
-		"version": "29-ea+2-72"
+		"version": "29-ea+3-163"
 	},
 	"order": 24.0,
 	"deltas": [
@@ -1828,6 +1828,16 @@
 							"status": "notmodified",
 							"javadoc": "https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/net/Socket.html",
 							"deltas": [
+								{
+									"type": "method",
+									"name": "Socket(InetAddress, int, boolean)",
+									"status": "removed"
+								},
+								{
+									"type": "method",
+									"name": "Socket(String, int, boolean)",
+									"status": "removed"
+								},
 								{
 									"type": "method",
 									"name": "setPerformancePreferences(int, int, int)",
